@@ -16,7 +16,7 @@ English and Russian, decimal point or comma by the language of the band.
 
 ## Install
 
-You need a band with the [fit3-toolkit](https://github.com/yksen/fit3-toolkit) Application Hub, firmware `R390XXU0AZA3`. Take `advanced-calculator.f3x` from [Releases](../../releases) and add it in the **Apps** tab of the Android app, or from a PC:
+You need a band with the [fit3-toolkit](https://github.com/yksen/fit3-toolkit) Application Hub, firmware `R390XXU0AZA3`. Take `advanced-calculator.f3x` from [Releases](../../releases) and add it in the **Apps** tab of the Android app, or from a PC. On the band it is listed as Calculator.
 
 ```sh
 python3 -I fit3-toolkit/src/device/f3x_install.py --addr <band address> install advanced-calculator.f3x

@@ -5,4 +5,4 @@ set -e
 cd "$(dirname "$0")"
 TK="${FIT3_TOOLKIT:-../fit3-toolkit}"
 [ -d "$TK/src/f3x" ] || { echo "Set FIT3_TOOLKIT=/path/to/fit3-toolkit"; exit 1; }
-python3 -I "$TK/src/f3x/build_f3x.py" calc.c advanced-calculator.f3x --name "Advanced Calculator" --icon calc_icon.png
+python3 -I "$TK/src/f3x/build_f3x.py" calc.c advanced-calculator.f3x --name "Calculator" --icon calc_icon.png

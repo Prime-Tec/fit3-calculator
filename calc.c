@@ -437,4 +437,4 @@ static void calc_destroy(void *st) {
     if (crc32_update(0, (const u8 *)&s->v, sizeof(Save)) != s->crc) blob_save(SAVE_PATH, &s->v, sizeof(Save));            /* one short write, and only if something changed */
     app_free(s->fonts); app_free(s);
 }
-APP_EXPORT(calc, "Advanced Calculator", 0, calc_create, calc_back, calc_destroy)
+APP_EXPORT(calc, "Calculator", 0, calc_create, calc_back, calc_destroy)
